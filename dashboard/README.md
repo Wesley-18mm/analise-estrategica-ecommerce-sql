@@ -7,9 +7,9 @@ A análise foi estruturada a partir de cinco dimensões: eficiência comercial, 
 
 # 2. Tecnologias utilizadas
    
-PostgreSQL — armazenamento e consulta dos dados.
-SQL — extração, transformação e análise dos dados.
-Power BI — modelagem, indicadores e visualização dos resultados.
+PostgreSQL - armazenamento e consulta dos dados.
+SQL - extração, transformação e análise dos dados.
+Power BI - modelagem, indicadores e visualização dos resultados.
 
 # 3. Indicadores analisados
    
@@ -24,17 +24,17 @@ Desempenho por faixa de renda.
 
 # 4. Estrutura do dashboard
    
-Página 01 — Visão Executiva
+Página 01 - Visão Executiva
 
 Visão consolidada dos indicadores comerciais e financeiros, com comparações entre produtos, lojas e faixas de renda.
 ![Visão Executiva](imagens/01-visao-executiva.jpg)
 
-Página 02 — Diagnóstico Executivo
+Página 02 - Diagnóstico Executivo
 
 Análise do funil comercial, identificação de pontos de abandono e comparação do desempenho entre produtos e lojas.
 ![Diagnóstico Executivo](imagens/02-diagnostico-executivo.jpg)
 
-Página 03 — Plano de Ação
+Página 03 - Plano de Ação
 
 Apresentação das oportunidades identificadas e das ações recomendadas para melhorar a eficiência comercial.
 ![Plano de Ação](imagens/03-plano-de-acao.jpg)
